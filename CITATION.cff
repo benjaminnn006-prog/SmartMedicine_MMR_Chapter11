@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this educational repository, please cite it and the original MMR study."
+title: "Chapter 11 Smart Medicine Tiered Practices"
+type: software
+version: 1.0.0
+date-released: 2026-07-22
+repository-code: "https://github.com/benjaminnn006-prog/SmartMedicine_MMR_Chapter11"
+url: "https://github.com/benjaminnn006-prog/SmartMedicine_MMR_Chapter11"
+authors:
+  - family-names: "顾"
+    given-names: "海花"
+keywords:
+  - medical artificial intelligence
+  - survival analysis
+  - PAM50
+  - co-expression network
+  - machine learning education
+references:
+  - type: article
+    title: "Application of a co-expression network for the analysis of aggressive and non-aggressive breast cancer cell lines"
+    authors:
+      - family-names: "Guo"
+        given-names: "L"
+      - family-names: "Zhang"
+        given-names: "K"
+      - family-names: "Bing"
+        given-names: "Z"
+    journal: "Molecular Medicine Reports"
+    year: 2017
+    volume: 16
+    start: 7967
+    end: 7978
+    doi: "10.3892/mmr.2017.7608"

@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.venv/
+venv/
+
+# The course data archive is supplied separately and must not be redistributed.
+source_archive/MMR.zip
+
+# Patient-level derived data, fitted models, and regenerated outputs.
+**/data/processed/
+**/models/
+**/outputs/
+
